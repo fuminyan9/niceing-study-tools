@@ -1,0 +1,221 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>助動詞活用表｜Niceing勉強ツール 古典文法</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;display:flex;flex-direction:column;color:#182f41;background:#dce2e6;font:15px system-ui,sans-serif}header,footer,nav{display:flex;align-items:center;gap:8px}header{background:#172f42;color:white;padding:10px 2%;gap:15px}b{font: bold 21px Georgia;letter-spacing:2px}header span{border-left:1px solid #87949d;padding-left:14px}select,button{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer;border-radius:6px;padding:9px 11px;white-space:nowrap}select{margin-left:auto;background:white;color:#213747;max-width:42vw}footer{padding:7px 1%;background:white;box-shadow:0 -1px 5px #1232;justify-content:space-between;font-size:14px}nav{gap:3px}button:not(#grid button):hover,button:focus-visible{background:#ddecef;color:#143c53}button:focus-visible{outline:3px solid #148cca;z-index:3}button.on{background:#185665;color:white}main{flex:1;overflow:auto;min-height:0;direction:rtl;padding:12px}#frame{position:relative;margin:auto;overflow:hidden;box-shadow:0 3px 14px #1233}article{position:absolute;right:0;top:0;transform-origin:top right;background:#fffefa;width:1720px;height:1070px;padding:34px 38px;direction:ltr;font:21px 'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif;color:#191f26}
+#grid{display:grid;direction:rtl;grid-template-columns:66px repeat(28,54px);grid-template-rows:72px 94px 214px repeat(6,86px) 118px;border:2px solid #37505b;width:max-content}#grid>*{direction:ltr;display:flex;justify-content:center;align-items:center;gap:1px;border-left:1px solid #879498;border-bottom:1px solid #879498;padding:0;border-radius:0;line-height:1.1}i,h1{writing-mode:vertical-rl;font-style:normal}h1{position:absolute;right:32px;top:38px;font-size:37px;letter-spacing:7px;margin:0}#grid .head,.group{background:#dbe9ef;font-weight:bold;color:#173e52}.group{font:600 19px system-ui}.word{font-size:26px;font-weight:bold}.form{background:#fcece8}.form:nth-child(even){background:#fff1ed}#grid .edge{border-left:2px solid #3e535c}#grid .mark{background:#ffe394}#grid .sel{box-shadow:inset 0 0 0 3px #257988;background:#d9f0ee}#grid .hide{background:#b24b50;color:white}small{display:block;margin-top:11px;font:17px system-ui;letter-spacing:1px;color:#425765}dialog{width:min(420px,92vw);border:0;border-radius:12px;padding:24px;color:inherit;line-height:1.8}dialog::backdrop{background:#0d27385c}dialog button{float:right;background:#edf2f5}h2{margin:0}#ratio{min-width:53px;text-align:center;font-variant-numeric:tabular-nums}#red{color:#ad343b}#red.on{background:#aa4046;color:white}#zoom button{font-size:20px;padding:5px 10px}#zoom{border:1px solid #dae1e5;border-radius:7px}#zoom #fit{font-size:14px;border-left:1px solid #dde3e5}#hint{text-align:center;padding:6px;background:#f4f8fa;font-size:13px} @media(max-width:850px){footer{flex-wrap:wrap;justify-content:center;gap:2px}footer nav{max-width:100%;overflow:auto}button{padding:10px 7px}header{gap:7px;font-size:13px}b{font-size:16px}header span{padding-left:7px}#hint{font-size:12px}}
+main{position:relative;overflow:hidden;touch-action:none;user-select:none;padding:0;cursor:grab;direction:ltr}#frame{width:1720px;height:1070px;position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}#grid button>*{pointer-events:none}.moving *{cursor:grabbing!important}#grid .test{background:#23717b;color:white;box-shadow:none}#grid .solution{background:#d6efea;color:#134d4f;box-shadow:none}#drill{background:white;border-top:1px solid #bacdd1;padding:9px 5px}.line{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}#drill select,#answer{margin:0;border:1px solid #b5cace;border-radius:6px;padding:7px;font:inherit;max-width:95%}#answer{width:min(350px,90vw)}#target{font-size:18px;color:#0d535d}#result{text-align:center;margin-top:6px;font-size:14px}#train{background:#18636c;color:white;padding-inline:16px}body.practicing #hint,body.practicing footer nav:first-child{display:none}body.practicing footer{justify-content:center}#drill [hidden]{display:none}#ratio{min-width:45px}#drill button{padding:8px}header{flex-shrink:0}footer{flex-shrink:0}#drill{max-height:45dvh;overflow:auto;flex-shrink:0}main{min-height:45px}@media(max-width:600px){header{gap:3px;padding:6px}header span{display:none}#train{padding:9px}#answer{order:5;width:94%;font-size:16px}.line{gap:4px}#target{font-size:15px}#drill{font-size:14px}#result{font-size:12px}#drill select{padding:6px}footer{padding:4px}footer button{padding:7px}#jump{max-width:35vw}}#view{overflow:clip;overscroll-behavior:none;-webkit-user-select:none}#grid .sel{background:#c7e7e8;color:#143f49;box-shadow:inset 2px 0 #247782,inset -2px 0 #247782}#grid .sel.hide{color:white;background:#aa4046}#grid .sel.mark{background:#ffe394;color:#172f42}
+#solo{display:none}.practicing #view,.practicing #zoom,.practicing #target{display:none}.practicing #solo{display:flex;flex:1;min-height:0;overflow:auto;padding:14px;background:#eef2f4}
+#quiz{margin:auto;width:min(100%,680px);background:#fffefa;border:1px solid #cad5da;box-shadow:0 4px 22px #1433430b;text-align:center;padding:clamp(14px,4vw,42px);border-radius:8px}
+#quiz h2{font:600 clamp(30px,5vw,52px) 'Yu Mincho',serif;margin:0 0 24px}
+#slots{display:grid;grid-template-columns:repeat(6,1fr);direction:ltr;border:1px solid #bacace}
+#slots div{border-right:1px solid #bacace;direction:ltr}#slots div:last-child{border:0}
+#slots span{display:block;background:#e4eef1;font-size:clamp(12px,2vw,15px);padding:9px 0}
+#slots em{writing-mode:vertical-rl;font:600 clamp(17px,3vw,23px) 'Yu Mincho',serif;min-height:8em;line-height:1.15;vertical-align:middle;padding:6px 0;color:#135f63}#slots em.blank{color:#7e919a;font-family:system-ui}#slots em.multi{font-size:clamp(14px,2.3vw,19px)}
+#slots div{display:flex;flex-direction:column}#slots em{margin:auto}
+#quiz p{font-size:13px;color:#506b79;margin:0 0 12px}
+#drill{padding-block:14px}#result{margin-top:10px}#hint{min-height:2.4em}#hint:before{content:"ドラッグ・2本指スクロールで移動　｜　ピンチ・Ctrl＋ホイールで拡大縮小　｜　0で全体表示　　";color:#1f6068}
+@media(max-width:600px){#hint:before{content:"ドラッグで移動・ピンチで拡大縮小・全体表示で戻る　"}#quiz{padding:12px 6px}.practicing #solo{padding:7px}#slots em.multi{font-size:13px}#drill{padding:6px}}
+#grid button:focus-visible{outline:3px solid #148cca;outline-offset:-3px}
+#sound{border:1px solid #bfd0d4;color:#155764}#audioMsg{font-size:12px;text-align:center;color:#456276;margin-top:5px}#audioMsg:empty{display:none}#drill{max-height:52dvh}
+#train{padding:9px 12px}#translations{margin:12px 0;display:grid;grid-template-columns:auto 1fr;line-height:1.55}#translations dt,#translations dd{padding:9px 7px;border-bottom:1px solid #dae5e7;margin:0}#translations dt{color:#185665;font-weight:600;background:#edf5f5;max-width:8em}#translations dd{padding-left:12px}#info{max-height:86dvh}#detail h3{font-size:15px;margin-bottom:0}#detail small{font:13px system-ui;letter-spacing:0}#detail p{margin:10px 0}@media(max-width:920px){footer{flex-wrap:wrap;justify-content:center}}@media(max-width:440px){footer nav:first-child{width:100%;justify-content:space-evenly;gap:0}footer nav:first-child button{font-size:clamp(12px,3.6vw,14px);padding:9px 4px}#train{padding:9px 7px}}
+</style>
+<header><b>Niceing勉強ツール</b><a href="index.html" style="color:#fff">ホーム</a><span>古典文法</span><select id="jump" aria-label="助動詞へ移動"><option value="">助動詞を探す</option></select><button id="help">使い方</button></header>
+<main id="view"><div id="frame"><article id="paper"><h1>助動詞活用表</h1><div id="grid"></div><small>○　該当する形なし　　（　）用法が限られる形　　※ 特殊な接続は助動詞名を選んで確認できます。　　　　　　　　　高校古典文法　｜　主要28項目</small></article></div></main><section id="solo"><div id="quiz"><p>未然形から命令形まで、左から順に</p><h2 id="prompt"></h2><div id="slots"></div></div></section>
+<div id="hint" aria-live="polite"></div>
+<section id="drill" hidden>
+<div class="line"><select id="kind" aria-label="練習方法"><option value="say">暗唱</option><option value="type">入力</option></select><strong id="target"></strong>
+<select id="delay" aria-label="答えまでの時間"><option value="3">3秒後</option><option value="5" selected>5秒後</option><option value="8">8秒後</option><option value="12">12秒後</option></select>
+<input id="answer" autocomplete="off" placeholder="六つの形を順に入力" aria-label="未然形から順に入力" hidden>
+<button id="go" class="on">開始</button><button id="next">次へ →</button><button id="sound">音声テスト</button><button id="end">終了</button></div>
+<div id="result" role="status"></div><div id="audioMsg" role="status"></div></section><footer><nav><button id="read">閲覧</button><button id="red">赤シート</button><button id="train">暗唱</button><button id="mask">暗記</button><button id="pen">マーカー</button><button id="clear">解除</button></nav><nav id="zoom"><button id="minus" aria-label="縮小">−</button><span id="ratio"></span><button id="plus" aria-label="拡大">＋</button><button id="fit">全体表示</button></nav><nav><button id="full">全画面</button></nav></footer>
+<dialog id="info"><button onclick="this.parentNode.close()">閉じる</button><div id="detail"></div></dialog>
+<script>
+const data=`る 受身・尊敬/自発・可能 れ れ る るる るれ れよ 下二段型 人に笑はる。
+らる 受身・尊敬/自発・可能 られ られ らる らるる らるれ られよ 下二段型 昔のこと思ひ出でらる。
+す 使役・尊敬 せ せ す する すれ せよ 下二段型 子に文を書かす。
+さす 使役・尊敬 させ させ さす さする さすれ させよ 下二段型 子に絵を見さす。
+しむ 使役・尊敬 しめ しめ しむ しむる しむれ しめよ 下二段型 人をして歌を詠ましむ。
+ず 打消 （ず）/ざら ず/ざり ず ぬ/ざる ね/ざれ ざれ 特殊型 花いまだ咲かず。
+む 推量・意志・勧誘/適当・仮定・婉曲 ○ ○ む む め ○ 四段型 明日は山に登らむ。
+むず 推量・意志・勧誘/適当・仮定・婉曲 ○ ○ むず むずる むずれ ○ サ変型 やがて雨降らむず。
+じ 打消推量/打消意志 ○ ○ じ じ じ ○ 無変化型 二度と行かじ。
+まし 反実仮想・推量/ためらいの意志 ましか/ませ ○ まし まし ましか ○ 特殊型 羽あらば空を飛ばまし。
+まほし 希望 （まほしく）/まほしから まほしく/まほしかり まほし まほしき/まほしかる まほしけれ ○ シク活用型 都を見まほし。
+き 過去 （せ） ○ き し しか ○ 特殊型 昨日見し花。
+けり 過去・詠嘆 （けら） ○ けり ける けれ ○ ラ変型 春になりけり。
+つ 完了・強意/並列 て て つ つる つれ てよ 下二段型 文を書きつ。
+ぬ 完了・強意/並列 な に ぬ ぬる ぬれ ね ナ変型 日は暮れぬ。
+たり 完了・存続 たら たり たり たる たれ たれ ラ変型 庭に花咲きたり。
+けむ 過去推量/過去の原因推量/伝聞・婉曲 ○ ○ けむ けむ けめ ○ 四段型 何ゆゑ泣きけむ。
+たし 希望 （たく）/たから たく/たかり たし たき/たかる たけれ ○ ク活用型 故郷に帰りたし。
+らむ 現在推量/現在の原因推量/伝聞・婉曲 ○ ○ らむ らむ らめ ○ 四段型 今ごろ何を思ふらむ。
+べし 推量・意志・可能/当然・命令・適当 （べく）/べから べく/べかり べし べき/べかる べけれ ○ ク活用型 約束を守るべし。
+らし 推定 ○ ○ らし らし らし ○ 無変化型 山には雪降るらし。
+めり 推定・婉曲 ○ （めり） めり める めれ ○ ラ変型 人の来るめり。
+なり 伝聞・推定 ○ （なり） なり なる なれ ○ ラ変型 山に鹿鳴くなり。
+まじ 打消推量・打消意志/不可能・打消当然/禁止・不適当 （まじく）/まじから まじく/まじかり まじ まじき/まじかる まじけれ ○ シク活用型 人に語るまじ。
+なり 断定・存在 なら なり/に なり なる なれ なれ ナリ活用型 これは夢なり。
+たり 断定 たら たり/と たり たる たれ たれ タリ活用型 将軍たる者。
+ごとし 比況・例示 ○ ごとく ごとし ごとき ○ ○ ク活用型 雲のごとく白し。
+り 完了・存続 ら り り る れ れ ラ変型 桜の花咲けり。`.split('\n').map(s=>s.split(' '))
+const $=s=>document.getElementById(s),groups=[[11,'未然形'],[7,'連用形'],[6,'終止形（ラ変型は連体形）'],[4,'その他 ※']],rows=['助動詞','意味','未然形','連用形','終止形','連体形','已然形','命令形','活用型']
+let mode='read',marks=new Set,hidden=new Set,cells=[],scale=1,auto=true,chosen=-1
+try{marks=new Set(JSON.parse(localStorage.lernia28))}catch{}
+const label=i=>data[i][0]+(['なり','たり'].includes(data[i][0])?'（'+data[i][1]+'）':'')
+function add(tag,cls,v){let el=document.createElement(tag);el.className=cls;el.innerHTML=v;$('grid').append(el);return el}
+function vertical(v){let parts=v.split('/');return parts.map(s=>'<i style="font-size:'+Math.min(parts.length>2?14:parts.length>1?19:21,Math.floor((v.includes('・')?201:79)/s.length))+'px">'+s+'</i>').join('')}
+function show(title,content){$('detail').innerHTML='<h2>'+title+'</h2>'+content;$('info').showModal()}
+const gloss={
+受身:'～される',尊敬:'～なさる・お～になる',自発:'自然と～される',可能:'～できる',使役:'～させる',打消:'～ない',
+推量:'～だろう',意志:'～しよう',勧誘:'一緒に～しよう',適当:'～するのがよい',仮定:'もし～としたら',婉曲:'～ような',
+打消推量:'～ないだろう',打消意志:'～するまい',反実仮想:'もし～なら、…だろうに',ためらいの意志:'～しようかしら',希望:'～したい',過去:'～た',詠嘆:'～だなあ・～たのだなあ',
+完了:'～た・～てしまった',強意:'きっと～（だろう）',並列:'～たり…たり',存続:'～ている・～てある',
+過去推量:'～ただろう',過去の原因推量:'なぜ～たのだろう',伝聞:'～そうだ・～という',現在推量:'今ごろ～ているだろう',現在の原因推量:'なぜ～ているのだろう',
+当然:'～するはずだ・～すべきだ',命令:'～せよ',推定:'～らしい',不可能:'～できない',打消当然:'～はずがない',禁止:'～してはいけない',不適当:'～しないほうがよい',断定:'～である',存在:'～にある・～にいる',比況:'～のようだ',例示:'～のような（例えば～）'}
+const special={16:{伝聞:'～たそうだ・～たという',婉曲:'～たような'},18:{伝聞:'～ているそうだ・～という',婉曲:'～ているような'},19:{意志:'～するつもりだ'},21:{推定:'～ようだ（目で見て）',婉曲:'～ように思われる'},22:{推定:'～ようだ（音などから）'}}
+function translation(i){
+let pairs=data[i][1].split(/[・/]/).map(k=>'<dt>'+k+'</dt><dd>'+(special[i]?.[k]||gloss[k])+'</dd>').join('')
+show(label(i),'<h3>意味と訳し方</h3><dl id="translations">'+pairs+'</dl><small>文脈に合わせて訳し分けます。</small><p>例　'+data[i][9]+'</p><button id="more">接続・活用を見る</button>')
+$('more').onclick=()=>{$('info').close();explain(i)}
+$('info').scrollTop=0
+}
+function explain(i){let d=data[i],c=i<11?'未然形':i<18?'連用形':i<24?'終止形（ラ変型には連体形）':['体言・連体形','体言','体言・連体形・助詞「の」「が」','サ変の未然形・四段の已然形'][i-24]
+if(i<4)c+=i%2?'（四段・ナ変・ラ変以外）':'（四段・ナ変・ラ変）'
+if(i===11)c+='（カ変・サ変には特殊な接続あり）'
+show(d[0],'<p>'+d[1].replaceAll('/','・')+'　／　'+d[8]+'</p>接続　'+c+'<p>例　'+d[9]+'</p>'+rows.slice(2,8).map((n,j)=>n+'　'+d[j+2].replaceAll('/','・')).join('<br>'))}
+add('div','head',vertical('接続'))
+groups.forEach(([n,t])=>add('div','group',t).style.gridColumn='span '+n)
+function toggle(list){let set=mode==='pen'?marks:hidden,remove=list.every(k=>set.has(k));list.forEach(k=>remove?set.delete(k):set.add(k));if(mode==='pen')try{localStorage.lernia28=JSON.stringify([...marks])}catch{}paint()}
+rows.forEach((n,r)=>{
+let h=add('button','head',vertical(n));h.onclick=()=>{if(practice)return;if(mode==='read')setMode('mask');toggle(cells.filter(x=>x.r===r).map(x=>x.key))}
+data.forEach((d,i)=>{
+let key=i+'-'+r,el=add('button','',vertical(d[r]));let base=(r===0?'word':r>=2&&r<=7?'form':'')+([10,17,23].includes(i)?' edge':'')
+if(!r)el.style.fontWeight='bold'
+cells.push({key,el,r,i,base})
+el.onclick=()=>{if(practice)return ask(i);if(mode==='read'){if(r===1)translation(i);else explain(i)}else if(!r&&mode!=='pen')toggle(cells.filter(x=>x.i===i&&x.r).map(x=>x.key));else toggle([key])}
+})})
+function paint(){cells.forEach(({key,el,r,i,base})=>{let test=practice&&i===q&&r>=2&&r<=7,hide=practice?test&&!shown:['mask','red'].includes(mode)&&hidden.has(key);el.className=base+(test?(shown?' solution':' test'):'')+(marks.has(key)?' mark':'')+(hide?' hide':'')+(chosen===i?' sel':'');el.innerHTML=hide?'？':vertical(data[i][r]);el.setAttribute('aria-label',(hide?'隠したマス':label(i)+' '+data[i][r])+' '+rows[r])})}
+function setMode(m){mode=m;['read','mask','red','pen'].forEach(id=>{$(id).classList.toggle('on',m===id);$(id).setAttribute('aria-pressed',m===id)})
+if(m==='red')hidden=new Set(cells.filter(x=>x.r>1&&x.r<8&&data[x.i][x.r]!=='○').map(x=>x.key))
+if(m==='mask')hidden.clear()
+$('hint').textContent={read:'意味を押すと訳し方を表示',red:'隠れたマスを押すと答えを確認できます。赤シートをもう一度押すと再出題します。',mask:'マス・右端の見出し・助動詞名を押して、個別・行・列を隠せます。',pen:'マスを押して色を付けます。もう一度押すと消えます。'}[m];paint();if(auto)zoom()}
+for(let id of ['read','mask','red','pen'])$(id).onclick=()=>setMode(id)
+$('clear').onclick=()=>{if(mode==='pen'){if(marks.size&&confirm('マーカーをすべて消しますか？'))toggle([...marks])}else{hidden.clear();chosen=-1;$('jump').value='';paint()}}
+const v=$('view')
+let x=0,y=0,practice=false,shown=false,q=0,timer,spoken,drag=false
+function place(){
+const limit=(a,w,t)=>t<=w?(w-t)/2:Math.min(0,Math.max(w-t,a))
+x=limit(x,v.clientWidth,1720*scale);y=limit(y,v.clientHeight,1070*scale)
+$('frame').style.transform='translate('+x+'px,'+y+'px) scale('+scale+')'
+$('ratio').textContent=Math.round(scale*100)+'%'}
+function zoom(z,a=v.clientWidth/2,b=v.clientHeight/2,dx=0,dy=0){
+let fit=Math.min((v.clientWidth-16)/1720,(v.clientHeight-16)/1070),old=scale
+auto=!z;scale=auto?fit:Math.max(fit,Math.min(5,z))
+x=a+dx-(a-x)*scale/old;y=b+dy-(b-y)*scale/old;place()}
+$('plus').onclick=()=>zoom(scale*1.3);$('minus').onclick=()=>zoom(scale/1.3);$('fit').onclick=()=>zoom()
+new ResizeObserver(()=>{if(!practice)auto?zoom():place()}).observe(v)
+function pan(dx,dy){x+=dx;y+=dy;place()}
+v.addEventListener('wheel',e=>{
+e.preventDefault()
+let r=v.getBoundingClientRect(),k=e.deltaMode===1?16:e.deltaMode===2?v.clientHeight:1
+if(e.ctrlKey||e.metaKey){zoom(scale*Math.exp(-Math.max(-.6,Math.min(.6,e.deltaY*k*.006))),e.clientX-r.left,e.clientY-r.top);return}
+if(e.shiftKey&&!e.deltaX)pan(-e.deltaY*k,0)
+else pan(-e.deltaX*k,-e.deltaY*k)
+},{passive:false})
+let points=new Map,origin
+function pos(e){let r=v.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+function center(){let [a,b=a]=points.values();return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(b[0]-a[0],b[1]-a[1])]}
+v.addEventListener("mousedown",e=>{if(e.button===0)e.preventDefault()})
+v.onpointerdown=e=>{if(e.button||points.size>=2)return;if(!points.size){origin=pos(e);drag=false}
+points.set(e.pointerId,pos(e));if(points.size===2)drag=true;if(e.isTrusted)e.target.setPointerCapture(e.pointerId)}
+v.onpointermove=e=>{if(!points.has(e.pointerId))return
+let p=pos(e);if(!drag&&Math.hypot(p[0]-origin[0],p[1]-origin[1])<5)return
+drag=true;v.classList.add('moving');let [a,b,d]=center();points.set(e.pointerId,p);let [c,f,g]=center()
+if(d&&g)zoom(scale*g/d,a,b,c-a,f-b);else pan(c-a,f-b)}
+v.onpointerup=v.onpointercancel=v.onlostpointercapture=e=>{if(!points.has(e.pointerId))return;if(e.type==="pointerup")v.onpointermove(e);else drag=true;points.delete(e.pointerId);if(!points.size)v.classList.remove('moving')}
+v.addEventListener('click',e=>{if(drag&&(e.detail||e.pointerType)){e.stopPropagation();e.preventDefault()}},true)
+function focusCol(i){
+let el=cells[i].el
+x=v.clientWidth/2-(el.offsetLeft+el.offsetWidth/2)*scale
+y=Math.max(0,12-(el.offsetTop-4)*scale)
+if(1070*scale>v.clientHeight)y=12-(el.offsetTop-4)*scale
+place()}
+data.forEach((d,i)=>$('jump').add(new Option(label(i),i)))
+$('jump').onchange=e=>{let i=e.target.value===''?-1:+e.target.value;if(practice){if(i>=0)ask(i);else $('jump').value=q;return}chosen=i;paint();if(i>=0)focusCol(i)}
+const synth=window.speechSynthesis,typing=()=>$('kind').value==='type',msg=s=>$('result').textContent=s
+let watchdog
+function audioStatus(s){$('audioMsg').textContent=s}
+function quiet(){
+clearTimeout(watchdog)
+if(spoken){spoken.onstart=spoken.onend=spoken.onerror=null;spoken=null;synth.cancel()}
+audioStatus('')
+}
+function stop(){clearInterval(timer);timer=null;quiet()}
+function speak(text,test=false){
+quiet()
+const retry='読み上げできません。日本語音声の設定を確認し、もう一度お試しください。'
+if(!synth||!window.SpeechSynthesisUtterance)return audioStatus(retry)
+try{
+const u=spoken=new SpeechSynthesisUtterance(text)
+const voices=synth.getVoices().filter(v=>/^ja([-_]|$)/i.test(v.lang))
+const voice=voices.find(v=>v.localService)||voices[0]
+if(voice)u.voice=voice
+u.lang='ja-JP';u.rate=.82;u.volume=1
+const name=voice?voice.name:'日本語'
+audioStatus('音声を準備中…')
+watchdog=setTimeout(()=>{if(spoken===u)audioStatus('再生開始を確認できません。音声テストで再試行してください。')},4500)
+u.onstart=()=>{if(spoken!==u)return;clearTimeout(watchdog);audioStatus('読み上げ中　'+name)}
+u.onend=()=>{if(spoken!==u)return;clearTimeout(watchdog);spoken=null;audioStatus(test?'テスト終了。聞こえない場合は端末・タブのミュートと出力先をご確認ください。':'読み上げ終了')}
+u.onerror=e=>{if(spoken!==u)return;clearTimeout(watchdog);spoken=null;audioStatus(e.error==='not-allowed'?'再生が制限されました。音声テストを押してください。':retry)}
+synth.speak(u)
+}catch(e){quiet();audioStatus(retry)}
+}
+$('sound').onclick=()=>speak('音声テストです。あ、い、う、え、お。',true)
+function forms(i){return data[i].slice(2,8).map(s=>s.replace(/[（）]/g,'').split('/'))}
+function norm(s){return s.normalize('NFKC').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/まる|マル|〇|◯|×|[-ー]/g,'○').replace(/[、。・,\s/（）()]/g,'')}
+function grade(i,s){let vals=[''];for(let a of forms(i))vals=vals.flatMap(t=>a.map(u=>t+u));return vals.includes(norm(s))}
+function question(){
+$('prompt').textContent=label(q)
+$('slots').replaceChildren(...rows.slice(2,8).map((title,j)=>{
+const box=document.createElement('div'),n=document.createElement('span'),a=document.createElement('em')
+n.textContent=title
+const v=data[q][j+2]
+a.className=!shown?'blank':v.includes('/')?'multi':''
+a.textContent=shown?v.replaceAll('/','\n'):'？'
+a.style.whiteSpace='pre'
+box.append(n,a);return box}))
+$('solo').scrollTop=0
+}
+function ask(i){
+stop();q=i;chosen=i;shown=false;$('jump').value=i;$('target').textContent=label(i)
+$('sound').hidden=typing();$('answer').hidden=!typing();$('delay').hidden=typing();$('answer').value='';$('answer').disabled=false
+$('go').textContent=typing()?'採点':'開始'
+msg(typing()?'未然形から命令形まで続けて入力。形なしは「まる」、複数形はどちらか一つ。':'「開始」で暗唱、「次へ」で次の問題をすぐ開始します。')
+question();if(typing())$('answer').focus({preventScroll:true})}
+function reveal(){
+stop();shown=true;question()
+let a=forms(q).map(f=>f[0]),text=a.join(' ・ ')
+if(typing()){msg((grade(q,$('answer').value)?'正解！　':'もう一度確認　')+text);$('answer').disabled=true;$('go').textContent='再挑戦';$('next').focus({preventScroll:true});return}
+$('go').textContent='もう一度聴く';msg(text)
+speak(a.map(s=>s==='○'?'まる':s).join('、')+'。')}
+$('go').onclick=()=>{
+if(typing()){if(shown)return ask(q);if(!$('answer').value.trim())return msg('活用を入力してください。');return reveal()}
+if(timer||shown)return reveal()
+startRecital()}
+function startRecital(){
+stop()
+let t=Date.now()+Number($('delay').value)*1000
+$('go').textContent='今すぐ答え'
+function tick(){let n=Math.ceil((t-Date.now())/1000);if(n<=0)reveal();else msg('声に出して暗唱　あと '+n+' 秒')}
+timer=setInterval(tick,100);tick()}
+$('answer').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();$('go').click()}}
+$('next').onclick=()=>{ask((q+1)%data.length);if(!typing())startRecital()};$('kind').onchange=$('delay').onchange=()=>ask(q)
+let before
+$('train').onclick=()=>{before={chosen,auto,x,y,scale};practice=true;document.body.classList.add('practicing');$('train').hidden=true;$('drill').hidden=false;ask(chosen<0?q:chosen)}
+$('end').onclick=()=>{stop();practice=false;document.body.classList.remove('practicing');$('drill').hidden=true;$('train').hidden=false;({chosen,auto,x,y,scale}=before);$('jump').value=chosen<0?'':chosen;paint();if(auto)zoom();else place()}
+window.addEventListener('pagehide',stop)
+$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{show('全画面','この環境では全画面に切り替えられません。ブラウザの全画面機能をご利用ください。')}}
+document.onfullscreenchange=()=>{$('full').textContent=document.fullscreenElement?'全画面終了':'全画面'}
+$('help').onclick=()=>show('使い方','<p>右から左へ読みます。ドラッグ、2本指スクロール、矢印キーで移動。Shift＋ホイールで横移動。ピンチやCtrl＋ホイールで拡大縮小。上のメニューで助動詞を選び、下部の「暗唱」を押します。暗唱と入力のどちらも左から未然形の順です。練習中もメニューで変更できます。暗唱では「次へ」で次のカウントが始まります。「音声テスト」で端末の音量を確認できます。音声は各形の最初の表記を読みます。録音はしません。キーボードは＋、−、0（全体表示）に対応。</p><p>閲覧で例文を確認し、暗記で隠す範囲を指定します。解除は現在のマスクや選択を消します。マーカーは保存可能なブラウザに記録します。</p><p>学校文法の主な意味と活用を掲載。異形や古い用例の一部は省略しています。活用型や括弧の扱いには教材差があります。</p>')
+document.onkeydown=e=>{if(practice||e.ctrlKey||e.metaKey||$('info').open||['SELECT','INPUT'].includes(e.target.tagName))return;let dir={ArrowLeft:[70,0],ArrowRight:[-70,0],ArrowDown:[0,-70],ArrowUp:[0,70]}[e.key];if(dir){e.preventDefault();pan(...dir);return}let id={'+':'plus','=':'plus','-':'minus','0':'fit'}[e.key];if(id)$(id).click()}
+setMode('read')
+</script></html>

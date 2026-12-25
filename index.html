@@ -20,15 +20,16 @@
   <header class="topbar"><nav class="nav wrap" aria-label="メインナビゲーション"><a class="brand" href="./index.html" aria-label="Niceing勉強ツール ホーム"><span class="brand-mark" aria-hidden="true">N</span><span class="brand-word">Niceing<small>勉強ツール</small></span></a><a class="navlink" href="#tools">教材一覧</a></nav></header>
   <main class="wrap">
     <section class="hero" aria-labelledby="hero-heading"><div class="hero-copy"><p class="eyebrow">Niceing 勉強ツール</p><h1 id="hero-heading">必要な勉強を、<br>自分のペースで。</h1><p>英単語や古典文法など、日々の学習に使えるツールをまとめました。<br>学びたい教材を選んで、すぐに学習を始められます。</p></div></section>
-    <section class="section" id="tools" aria-labelledby="tools-heading"><div class="section-head"><h2 id="tools-heading">学習ツール</h2><span class="section-count" id="count" aria-live="polite"></span></div><div class="toolbar"><div class="filters" id="filters" aria-label="教科で絞り込む"></div><label class="search"><span aria-hidden="true"></span><span class="sr-only">教材を検索</span><input type="search" id="search" placeholder="教材を検索"></label></div><div class="tools-grid" id="grid"></div><div class="empty" id="empty" hidden>該当する教材がありません。</div><noscript><p>JavaScriptを有効にすると、教材一覧と検索機能を使用できます。</p><ul><li><a href="niceing-vocabulary.html">英単語 1700</a></li><li><a href="niceing-kobun.html">古文 助動詞</a></li></ul></noscript></section>
+    <section class="section" id="tools" aria-labelledby="tools-heading"><div class="section-head"><h2 id="tools-heading">学習ツール</h2><span class="section-count" id="count" aria-live="polite"></span></div><div class="toolbar"><div class="filters" id="filters" aria-label="教科で絞り込む"></div><label class="search"><span aria-hidden="true"></span><span class="sr-only">教材を検索</span><input type="search" id="search" placeholder="教材を検索"></label></div><div class="tools-grid" id="grid"></div><div class="empty" id="empty" hidden>該当する教材がありません。</div><noscript><p>JavaScriptを有効にすると、教材一覧と検索機能を使用できます。</p><ul><li><a href="niceing-vocabulary.html">英単語 1700（英検2級用）</a></li><li><a href="niceing-target1900.html">ターゲット1900</a></li><li><a href="niceing-kobun.html">古文 助動詞</a></li></ul></noscript></section>
   </main>
   <footer class="footer"><div class="wrap"><span class="footer-name">Niceing勉強ツール</span><span>© <span id="year">2026</span> Niceing</span></div></footer>
   <script>
     'use strict';
     // 教材を増やす場合は、この配列に1件追加します。対応するHTMLをindex.htmlと同じ場所へ配置してください。
     const TOOLS = [
-      {id:'vocabulary',subject:'英語',title:'英単語 1700',description:'セクションごとに英単語を学習し、語彙力を身につけるための教材。',keywords:['単語帳','英単語','語彙','英検','暗記'],tags:['英単語','単語学習'],icon:'Aa',bg:'#e4f0f4',fg:'#28617b',href:'niceing-vocabulary.html'},
-      {id:'kobun',subject:'国語',title:'古文 助動詞',description:'助動詞の活用・意味・接続を一覧で確認し、暗唱練習で定着させる教材。',keywords:['古典','古典文法','古文','活用表','赤シート','暗唱'],tags:['古典文法','暗唱練習'],icon:'む',bg:'#f3ebe1',fg:'#8b5e30',href:'niceing-kobun.html'}
+      {id:'vocabulary',subject:'英語',title:'英単語 1700（英検2級用）',description:'セクションごとに英単語を学習し、語彙力を身につけるための教材。',keywords:['単語帳','英単語','語彙','英検','暗記'],tags:['英単語','単語学習'],icon:'Aa',bg:'#e4f0f4',fg:'#28617b',href:'niceing-vocabulary.html'},
+      {id:'target1900',subject:'英語',title:'ターゲット1900',description:'ターゲット1900の英単語を学習できます。',keywords:['英単語','ターゲット','1900'],tags:['英単語','単語学習'],icon:'T',bg:'#e4f0f4',fg:'#28617b',href:'niceing-target1900.html'},
+{id:'kobun',subject:'国語',title:'古文 助動詞',description:'助動詞の活用・意味・接続を一覧で確認し、暗唱練習で定着させる教材。',keywords:['古典','古典文法','古文','活用表','赤シート','暗唱'],tags:['古典文法','暗唱練習'],icon:'む',bg:'#f3ebe1',fg:'#8b5e30',href:'niceing-kobun.html'}
     ];
     const $=id=>document.getElementById(id);
     let active='すべて';
